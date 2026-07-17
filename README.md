@@ -299,6 +299,3 @@ AI_Grading_tool/
 - Modular and extensible codebase
 - RESTful API design
 - Production-ready project organization
-LinkedIn:
-
-https://www.linkedin.com/in/moataz-soliman/
